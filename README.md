@@ -1,12 +1,12 @@
 # Hi, I'm Abdirihim 👋
 
-**Aspiring Cloud / DevOps Engineer based in London.** Computer Science graduate (Queen Mary University of London) building production-style infrastructure on AWS with Terraform, Docker and GitHub Actions.
+**Cloud / DevOps Engineer based in London.** Computer Science graduate (Queen Mary University of London) building production-style infrastructure on AWS with Terraform, Docker and GitHub Actions.
 
 I like taking something that works by hand and making it repeatable, secure and boring to deploy: infrastructure as code, keyless CI/CD, automated checks, and documentation someone else can follow.
 
 - 🔧 Currently: hands-on DevOps engineering programme at CoderCo
 - 📚 Working towards: HashiCorp Terraform Associate, then AWS Solutions Architect Associate
-- 🔎 Looking for: my first Junior DevOps / Cloud / Platform Engineer role
+- 🔎 Looking for: DevOps / Cloud / Platform Engineer role
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/abdirihimabdi) · abdirahima1@hotmail.com
 
 ---
