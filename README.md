@@ -4,7 +4,7 @@
 
 I like taking something that works by hand and making it repeatable, secure and boring to deploy: infrastructure as code, keyless CI/CD, automated checks, and documentation someone else can follow.
 
-- 🔧 Currently: hands-on DevOps engineering programme at CoderCo
+- 🔧 Currently: DevOps engineer at CoderCo
 - 📚 Working towards: HashiCorp Terraform Associate, then AWS Solutions Architect Associate
 - 🔎 Looking for: DevOps / Cloud / Platform Engineer role
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/abdirihimabdi) · abdirahima1@hotmail.com
